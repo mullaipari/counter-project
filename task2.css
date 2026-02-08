@@ -1,0 +1,22 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container{
+    background-color: lightblue;
+    padding: 50px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 0 10px gray;
+}
+
+button{
+    padding: 10px 20px;
+    margin: 10px;
+    border: none;
+    background-color:white;
+    cursor: pointer;
+}
